@@ -1,0 +1,35 @@
+# Local build products
+/build/
+/out/
+.vs/
+.vscode/
+.idea/
+*.obj
+*.exe
+*.o
+*.dll
+*.so
+*.a
+*.pdb
+*.ilk
+*.lib
+*.log
+*.zip
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+# Keep private inputs and credentials outside the repository.
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.osiv
+*.bin
+*.secret
+*.local
+/secrets/
+/private/
+/samples/
